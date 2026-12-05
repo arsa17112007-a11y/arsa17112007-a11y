@@ -134,7 +134,18 @@ Exploring software development, AI applications and real-world problem solving.
 - Build practical AI-powered applications.
 - Contribute to meaningful software projects.
 - Grow as a Software Engineer.
+---
 
+## 🏆 Certifications & Achievements
+
+- 📜 NPTEL – Digital Circuits
+- 📜 Infosys – Internet of Things Foundation
+- 📜 Infosys Springboard Certification
+- 📜 be10X – AI Tools Workshop
+- 🎓 Academic Achievement – 10th Grade: 95%
+- 🎓 Academic Achievement – 12th Grade: 96.5%
+
+---
 ---
 
 ## 🤝 Connect With Me
