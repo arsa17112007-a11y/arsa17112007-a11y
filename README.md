@@ -1,15 +1,11 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:172554,100:7C3AED&height=230&section=header&text=ARSATHA%20BEGAM&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=Dream%20%7C%20Code%20%7C%20Innovate&descSize=19&descAlignY=60&animation=fadeIn" width="100%"/>
-</div>
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,50:172554,100:6D28D9&height=220&section=header&text=ARSATHA%20BEGAM&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Dream%20%7C%20Code%20%7C%20Innovate&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:172554,100:7C3AED&height=230&section=header&text=ARSATHA%20BEGAM&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=Dream%20%7C%20Code%20%7C%20Innovate&descSize=19&descAlignY=60&animation=fadeIn" width="100%" alt="Profile Banner"/>
 
-# Hi, I'm Arsatha Begam M.S. 👋
+### Aspiring Software Engineer | ECE Student | Java Enthusiast
 
-### ✨ Aspiring Software Engineer | ECE Student | Java Developer
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=9D7BFF&center=true&vCenter=true&width=600&lines=Passionate+about+Java+Development;Exploring+Artificial+Intelligence;Building+Real-World+Projects;Learning+and+Growing+Every+Day" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=9D7BFF&center=true&vCenter=true&width=600&lines=Passionate+about+Java+Development;Exploring+Artificial+Intelligence;Building+Real-World+Projects;Learning+and+Growing+Every+Day" alt="Typing SVG"/>
 
 <br/>
 
@@ -22,7 +18,7 @@
 
 ## 👩‍💻 About Me
 
-<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation"/>
 
 - 🎓 Electronics and Communication Engineering Student.
 - 💻 Passionate about Java and Software Development.
@@ -66,18 +62,18 @@
 
 ### 🤖 DevPilot AI
 
-AI-Powered Developer Workspace.
+**AI-Powered Developer Workspace**
 
-An intelligent workspace concept designed to help developers with coding tasks.
+An intelligent developer workspace project designed to support coding and software development tasks.
 
 </td>
 <td width="50%">
 
 ### 🌱 EcoQuest
 
-Gamified Environmental Education Platform.
+**Gamified Environmental Education Platform**
 
-An interactive platform encouraging students to learn about environmental sustainability.
+An interactive platform that encourages students to learn about environmental sustainability through quizzes and challenges.
 
 [View Project](https://arsa17112007-a11y.github.io/Environment_project/)
 
@@ -88,9 +84,9 @@ An interactive platform encouraging students to learn about environmental sustai
 
 ### 🎓 CourseCompass AI
 
-AI-Based Course Recommendation System.
+**AI-Based Course Recommendation System**
 
-A project concept focused on helping students explore suitable learning paths.
+A project focused on helping students explore suitable courses and learning paths.
 
 </td>
 <td width="50%">
@@ -109,13 +105,13 @@ Exploring software development, AI applications and real-world problem solving.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arsa17112007-a11y&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D7BFF&icon_color=58A6FF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arsa17112007-a11y&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D7BFF&icon_color=58A6FF" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arsa17112007-a11y&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D7BFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arsa17112007-a11y&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D7BFF" alt="Top Languages"/>
 
-<br/>
+<br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=arsa17112007-a11y&theme=tokyonight&hide_border=true&background=0D1117"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=arsa17112007-a11y&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
 
 </div>
 
@@ -125,7 +121,7 @@ Exploring software development, AI applications and real-world problem solving.
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/8B5CF6/arsa17112007-a11y" width="100%" alt="GitHub contribution chart"/>
+<img src="https://ghchart.rshah.org/8B5CF6/arsa17112007-a11y" width="100%" alt="GitHub Contribution Chart"/>
 
 </div>
 
@@ -153,6 +149,7 @@ Exploring software development, AI applications and real-world problem solving.
 
 ### 💜 Dream Big. Code Smart. Build Better.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:172554,100:080B1A&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:172554,100:080B1A&height=120&section=footer" width="100%" alt="Footer Banner"/>
 
 </div>
+
