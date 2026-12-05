@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:172554,100:7C3AED&height=230&section=header&text=ARSATHA%20BEGAM&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=Dream%20%7C%20Code%20%7C%20Innovate&descSize=19&descAlignY=60&animation=fadeIn" width="100%"/>
+</div>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,50:172554,100:6D28D9&height=220&section=header&text=ARSATHA%20BEGAM&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Dream%20%7C%20Code%20%7C%20Innovate&descAlignY=58&descSize=18" width="100%"/>
